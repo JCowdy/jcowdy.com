@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Serve static site",
+			"type": "shell",
+			"command": "npx http-server static -a 127.0.0.1 -p 8080 -c-1",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
